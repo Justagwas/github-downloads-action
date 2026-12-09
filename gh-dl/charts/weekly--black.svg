@@ -19,7 +19,7 @@
   </defs>
   <rect class="bg" x="0" y="0" width="1000" height="360" rx="16" />
   <text class="title" x="64" y="34">Justagwas/github-downloads-action release downloads</text>
-  <text class="sub" x="64" y="352">Generated 2026-12-08</text>
+  <text class="sub" x="64" y="352">Generated 2026-12-09</text>
   <line x1="64" y1="52.00" x2="976" y2="52.00" class="grid"/>
   <text x="56" y="56.00" text-anchor="end" class="axis">1</text>
   <line x1="64" y1="94.00" x2="976" y2="94.00" class="grid"/>
@@ -38,12 +38,12 @@
   <polyline class="line" points="64.00,304.00 85.21,304.00 106.42,304.00 127.63,304.00 148.84,304.00 170.05,304.00 191.26,304.00 212.47,304.00 233.67,304.00 254.88,304.00 276.09,304.00 297.30,304.00 318.51,304.00 339.72,304.00 360.93,304.00 382.14,304.00 403.35,304.00 424.56,304.00 445.77,304.00 466.98,304.00 488.19,304.00 509.40,304.00 530.60,304.00 551.81,304.00 573.02,304.00 594.23,304.00 615.44,304.00 636.65,304.00 657.86,304.00 679.07,304.00 700.28,304.00 721.49,304.00 742.70,304.00 763.91,304.00 785.12,304.00 806.33,304.00 827.53,304.00 848.74,304.00 869.95,304.00 891.16,304.00 912.37,304.00 933.58,304.00 954.79,304.00 976.00,304.00"/>
   <circle class="dot" cx="976.00" cy="304.00" r="4.5"/>
   
-  <text class="axis" x="64.00" y="336" text-anchor="start">2026-10-25</text>
-  <text class="axis" x="233.67" y="336" text-anchor="middle">2026-11-02</text>
-  <text class="axis" x="403.35" y="336" text-anchor="middle">2026-11-10</text>
-  <text class="axis" x="573.02" y="336" text-anchor="middle">2026-11-18</text>
-  <text class="axis" x="742.70" y="336" text-anchor="middle">2026-11-26</text>
-  <text class="axis" x="912.37" y="336" text-anchor="middle">2026-12-05</text>
-  <text class="axis" x="976.00" y="336" text-anchor="end">2026-12-08</text>
+  <text class="axis" x="64.00" y="336" text-anchor="start">2026-10-26</text>
+  <text class="axis" x="233.67" y="336" text-anchor="middle">2026-11-03</text>
+  <text class="axis" x="403.35" y="336" text-anchor="middle">2026-11-11</text>
+  <text class="axis" x="573.02" y="336" text-anchor="middle">2026-11-19</text>
+  <text class="axis" x="742.70" y="336" text-anchor="middle">2026-11-27</text>
+  <text class="axis" x="912.37" y="336" text-anchor="middle">2026-12-06</text>
+  <text class="axis" x="976.00" y="336" text-anchor="end">2026-12-09</text>
   <text class="latest" x="976" y="34" text-anchor="end">Latest week: 0</text>
 </svg>
