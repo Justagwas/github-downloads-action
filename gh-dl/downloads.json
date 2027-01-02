@@ -3,7 +3,7 @@
   "owner": "Justagwas",
   "repo": "github-downloads-action",
   "visibility": "public",
-  "generatedAt": "2027-01-01T10:51:07.877Z",
+  "generatedAt": "2027-01-02T10:03:59.998Z",
   "stats": {
     "total": 0,
     "day": 0,
@@ -13,15 +13,14 @@
   "partial": {
     "day": false,
     "week": false,
-    "month": true
+    "month": false
   },
   "snapshots": {
     "windowDays": 45,
     "count": 44,
-    "firstDate": "2026-11-18",
-    "lastDate": "2027-01-01",
+    "firstDate": "2026-11-19",
+    "lastDate": "2027-01-02",
     "series": {
-      "2026-11-18": 0,
       "2026-11-19": 0,
       "2026-11-20": 0,
       "2026-11-21": 0,
@@ -64,7 +63,8 @@
       "2026-12-29": 0,
       "2026-12-30": 0,
       "2026-12-31": 0,
-      "2027-01-01": 0
+      "2027-01-01": 0,
+      "2027-01-02": 0
     }
   },
   "profile": {
